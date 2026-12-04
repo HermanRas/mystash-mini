@@ -7,7 +7,7 @@
 # asks for (VideoEncoder.php) and all are in this build.
 FROM mwader/static-ffmpeg:9.0.2-1 AS ffmpeg
 
-FROM php:8.3.36-fpm
+FROM php:8.3.37-fpm
 
 COPY --from=ffmpeg /ffmpeg /ffprobe /usr/local/bin/
 
